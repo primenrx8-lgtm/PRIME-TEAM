@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Prime Downloader</string>
+    <string name="brand_title_caps">PRIME DOWNLOADER</string>
+    <string name="brand_subtitle">AUTHORIZED MEDIA ENGINE</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Analyze</string>
+    <string name="nav_downloads">Progress</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Screen -->
+    <string name="home_input_label">Video or Media Link</string>
+    <string name="home_input_placeholder">Paste YouTube, TikTok, Facebook, or direct MP4 URL…</string>
+    <string name="btn_paste">Paste Link</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_analyze">Inspect Link</string>
+    <string name="btn_analyzing">Inspecting…</string>
+    <string name="btn_open_original">Open Original Video</string>
+    <string name="btn_share_link">Share Link</string>
+    <string name="btn_download_video">Download Video</string>
+    <string name="ownership_confirm_label">I confirm I own this video or have official permission to download it.</string>
+    <string name="sample_links_header">Quick Test Links</string>
+    <string name="supported_platforms_header">Supported Platforms</string>
+
+    <!-- Error Messages -->
+    <string name="error_empty_url">Please enter or paste a video link first.</string>
+    <string name="error_invalid_url">Invalid URL. Please enter a valid https:// video link.</string>
+    <string name="error_insecure_url">Only secure HTTPS links are permitted for privacy and safety.</string>
+    <string name="error_clipboard_empty">Clipboard is empty or contains no text.</string>
+
+    <!-- Downloads & History -->
+    <string name="downloads_title">Active Downloads</string>
+    <string name="downloads_empty_title">No Active Transfers</string>
+    <string name="downloads_empty_body">Inspect a permitted direct media link on the Analyze tab to start a real download.</string>
+    <string name="history_title">Download History</string>
+    <string name="history_empty_title">Vault is Empty</string>
+    <string name="history_empty_body">Completed, failed, and canceled transfers appear here. All history stays strictly on your device.</string>
+    <string name="btn_clear_history">Clear History</string>
+    <string name="btn_play_video">Open Video</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Remove</string>
+
+    <!-- Settings -->
+    <string name="settings_title">System Settings</string>
+    <string name="settings_dark_mode">Dark Gaming Mode</string>
+    <string name="settings_dark_mode_desc">Signature obsidian black &amp; crimson red aesthetic (recommended)</string>
+    <string name="settings_wifi_only">Wi-Fi Only Downloads</string>
+    <string name="settings_wifi_only_desc">Block media file downloads when on metered cellular networks</string>
+    <string name="settings_save_gallery">Also Save to Public Downloads</string>
+    <string name="settings_save_gallery_desc">Export completed authorized videos to device Downloads/PrimeDownloader</string>
+    <string name="settings_privacy_title">Privacy &amp; Compliance Shield</string>
+    <string name="settings_privacy_body">Prime Downloader collects zero analytics, requires no account, never scrapes protected streams, and strictly respects platform DRM and creator permissions.</string>
+</resources>
